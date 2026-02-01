@@ -1,6 +1,6 @@
 # Assignment 4 –  SOLID Architecture & Advanced OOP Features 
 
-## About Project
+- About Project
 
 This project is a refactored version of Assignment 3.  
 I refactored my project to follow SOLID principles..
@@ -10,11 +10,11 @@ The system allows creating and retrieving planets from a PostgreSQL database.
 
 ## What You Can Do
 
-- Create planets  
-- View all planets  
-- Validate input data  
-- Sort planets  
-- Inspect classes using reflection  
+ Create planets  
+ View all planets  
+ Validate input data  
+ Sort planets  
+ Inspect classes using reflection  
 
 ## Project Structure
 
@@ -69,10 +69,11 @@ ReflectionUtils prints:
 
 PostgreSQL
 
-Table:
+Tables:
 
 planets(id, name, hazard_level)
-
+missions
+salvage_items
 
 ## How To Run
 
