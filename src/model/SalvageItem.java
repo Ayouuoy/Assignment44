@@ -1,6 +1,6 @@
 package model;
 
-public abstract class SalvageItem extends BaseEntity
+public abstract class SalvageItem extends Entity
         implements Valuable, Risky {
 
     protected double value;
@@ -29,7 +29,7 @@ public abstract class SalvageItem extends BaseEntity
 
     public void setValue(double value) {
         if (value <= 0) {
-            throw new IllegalArgumentException("Value must be positive");
+            throw new IllegalArgumentException("Value isnt positive");
         }
         this.value = value;
     }

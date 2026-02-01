@@ -1,33 +1,22 @@
 package model;
 
-import java.util.ArrayList;
-import java.util.List;
+import model.Validatable;
 
-public class Mission extends BaseEntity {
+public class Mission extends Entity implements Validatable {
 
     private Planet planet;
-    private List<SalvageItem> items = new ArrayList<>();
-    private boolean active;
 
     public Mission(int id, String name, Planet planet) {
         super(id, name);
         this.planet = planet;
-        this.active = true;
     }
 
-    public void addItem(SalvageItem item) {
-        items.add(item);
-    }
-
-    public double getTotalValue() {
-        return items.stream().mapToDouble(SalvageItem::getValue).sum();
-    }
+    public Planet getPlanet() { return planet; }
 
     @Override
-    public String getEntityType() {
+    public String getType() {
         return "Mission";
     }
-
     @Override
     public boolean isValid() {
         return planet != null;

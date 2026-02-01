@@ -22,12 +22,4 @@ CREATE TABLE salvage_items (
                                FOREIGN KEY (mission_id) REFERENCES missions(id)
 );
 
-INSERT INTO planets (name, hazard_level) VALUES
-                                             ('Moon', 7),
-                                             ('Titan-X', 9);
-
-INSERT INTO missions (name, planet_id) VALUES
-                                           ('First Run', 1),
-                                           ('Risky Salvage', 2);
-
 

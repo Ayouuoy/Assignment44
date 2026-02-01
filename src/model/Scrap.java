@@ -17,7 +17,8 @@ public class Scrap extends SalvageItem {
     }
 
     @Override
-    public String getEntityType() {
+    public String getType() {
         return "SalvageItem";
     }
+
 }

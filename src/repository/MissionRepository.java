@@ -1,7 +1,7 @@
 package repository;
 
-import utils.DatabaseConnection;
 import exceptions.DatabaseOperationException;
+import utils.DatabaseConnection;
 
 import java.sql.*;
 
@@ -35,4 +35,5 @@ public class MissionRepository {
             throw new DatabaseOperationException("Failed to delete mission", e);
         }
     }
+
 }

@@ -8,7 +8,7 @@ public class MissionService {
     private MissionRepository repository = new MissionRepository();
 
     public void createMission(String name, int planetId) {
-        if (name == null || name.isBlank()) {
+        if (name == null) {
             throw new InvalidInputException("Mission name cannot be empty");
         }
         repository.create(name, planetId);
