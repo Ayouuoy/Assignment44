@@ -1,84 +1,71 @@
-Assignment 4 – SOLID Planet Project
-About Project
+# Assignment 4 –  SOLID Architecture & Advanced OOP Features 
 
-This project is an improved version of Assignment 3.
-I refactored my project to follow SOLID principles and better architecture.
+## About Project
 
-The project works with planets and stores them in a PostgreSQL database.
+This project is a refactored version of Assignment 3.  
+I refactored my project to follow SOLID principles..
 
-What You Can Do
+It demonstrates SOLID principles and advanced OOP features using a Planet Management System(Inspired by Lethal Company).
+The system allows creating and retrieving planets from a PostgreSQL database.
 
-Create planets
+## What You Can Do
 
-View all planets
+- Create planets  
+- View all planets  
+- Validate input data  
+- Sort planets  
+- Inspect classes using reflection  
 
-Validate input data
+## Project Structure
 
-Sort planets
+- Controller gets user commands  
+- Service checks logic and validation  
+- Repository works with database  
 
-Inspect classes using reflection
+## SOLID
 
-Project Structure
-controller -> service -> repository -> database
+- Each class has one responsibility  
+- Code is separated into layers  
+- Controllers use service interfaces  
+- Services use repository interfaces  
 
-
-Controller gets user commands
-
-Service checks logic and validation
-
-Repository works with database
-
-SOLID
-
-Each class has one job
-
-Code is separated into layers
-
-Controllers use service interfaces
-
-Services use repository interfaces
-
-Main Entity
+## Main Entity
 
 Planet
 
 Planet has:
+- id  
+- name  
+- hazard level  
 
-id
+Planet extends Entity.
 
-name
 
-hazard level
+## Interfaces
 
-Planet extends BaseEntity.
+- CrudRepository<T> – for CRUD operations  
+- PlanetService – service interface  
+- Validatable – checks if object is valid  
 
-Interfaces
 
-CrudRepository<T> – for CRUD operations
-
-PlanetService – service interface
-
-Validatable – checks if object is valid
-
-Generics
+## Generics
 
 Used in CrudRepository<T> and SortingUtils.
 
-Lambda
+## Lambda
 
-Planets are sorted by name using lambda.
+Planets are sorted by name using lambda expression.
 
-Reflection
+
+## Reflection
 
 ReflectionUtils prints:
+- class name  
+- fields  
+- methods  
 
-class name
 
-fields
-
-methods
-
-Database
+## Database
 
 PostgreSQL
 
@@ -86,23 +73,23 @@ Table:
 
 planets(id, name, hazard_level)
 
-How To Run
 
-Create database in PostgreSQL
+## How To Run
 
-Run schema.sql
+1. Create database in PostgreSQL  
+2. Run schema.sql  
+3. Set database credentials in DatabaseConnection  
+4. Run Main.java  
 
-Set database credentials in DatabaseConnection
 
-Run Main.java
-
-Screenshots
+## Screenshots
 
 Screenshots are in:
 
 docs/screenshots
 
-What I Learned
 
-I learned how to use SOLID principles, interfaces, generics, lambdas, and reflection.
+## What I Learned
+
+I learned how to use SOLID principles, interfaces, generics, lambdas, and reflection.  
 I also learned how to structure a project properly.
